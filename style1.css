@@ -1,0 +1,25 @@
+div {
+    margin: 5px 5px 5px 5px;
+}
+
+h1 {
+    color: blue;
+}
+
+#third {
+    content: hidden;
+}
+
+
+.right {
+    content: hidden;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+}
+
+p {
+    color: red;
+}
